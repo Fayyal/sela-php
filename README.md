@@ -10,13 +10,6 @@ Docs: https://pay.selapay.ly/docs
 composer require selapay/sela-php
 ```
 
-Until the package is listed on Packagist, add this repository first:
-
-```bash
-composer config repositories.sela vcs https://github.com/Fayyal/sela-php
-composer require selapay/sela-php
-```
-
 Or copy `Sela.php` into your project and `require` it.
 
 ## Create a payment
