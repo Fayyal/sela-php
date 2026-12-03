@@ -1,0 +1,27 @@
+{
+    "name": "selapay/sela-php",
+    "description": "Sela Pay PHP library — payments and webhook verification",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "classmap": [
+            "Sela.php"
+        ]
+    },
+    "homepage": "https://pay.selapay.ly/docs",
+    "keywords": [
+        "sela",
+        "selapay",
+        "payments",
+        "libya",
+        "webhook"
+    ],
+    "support": {
+        "docs": "https://pay.selapay.ly/docs/resources/sdks"
+    }
+}
